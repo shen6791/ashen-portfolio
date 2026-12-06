@@ -252,6 +252,52 @@
         </div>
       </article>
 
+      <article class="project project-full reveal">
+        <div>
+          <div class="badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l1.5-4.5A2 2 0 0 1 6.4 5h11.2a2 2 0 0 1 1.9 1.5L21 11"/><rect x="3" y="11" width="18" height="6" rx="2"/><circle cx="7.5" cy="14" r=".6"/><circle cx="16.5" cy="14" r=".6"/><path d="M5 17v2M19 17v2"/></svg>
+          </div>
+          <span class="tag">Product &middot; 2026</span>
+          <h3>Shenzee Garage</h3>
+          <p>A multi-tenant workshop management system for Sri Lankan garages, service centres and bike workshops: customers and vehicles, job cards and quotes, parts stock with weighted-average costing, invoices and payments, expenses and reports. A &ldquo;quick job&rdquo; starts from the customer's phone number and invoices itself when the work is done. The bike-workshop module adds a wash board, consumables that deduct from stock, staff commissions and attendance. Technicians don't need a login; supervisors record their work. A platform panel handles plans, per-garage limits, coupons and backups.</p>
+          <p>Each garage's data is separated by Postgres row-level security, and eight SQL test suites plus API end-to-end tests check it. A separate copy is deployed for a bike workshop; no paying garage uses it daily yet.</p>
+          <p class="stack">Next.js, TypeScript, Supabase / Postgres (RLS), Tailwind CSS</p>
+          <p class="fine">Private repository, so no public link.</p>
+        </div>
+      </article>
+
+      <article class="project project-full reveal">
+        <div>
+          <div class="badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v8a2 2 0 0 0 2 2h1v8M7 3v6M10 3v8a2 2 0 0 1-2 2"/><path d="M17 21V3c-2 1-3.5 3.5-3.5 7 0 2 1 3 2.5 3h1"/></svg>
+          </div>
+          <span class="tag">Product &middot; Nov 2026</span>
+          <h3>Restaurant management system</h3>
+          <p>Built from a written requirements document for a villa restaurant, then turned into a SaaS: tables, orders and kitchen tickets, a quick-sale till, table QR ordering, recipes and stock costing, staff, payroll with EPF/ETF, expenses and profit reports. Kitchen and guest display screens are customisable, tickets and receipts print silently through a small bridge, and the till keeps working offline from an encrypted local copy and syncs when the connection returns. Plans, trials and billing run from a platform console.</p>
+          <p>It's live with one restaurant on it and covered by 500+ automated checks. Delivery-app webhooks (Uber, PickMe) are built to a best-effort format; they need each app's partner credentials before they carry real orders.</p>
+          <p class="stack">Next.js, TypeScript, Supabase / Postgres, Tailwind CSS, IndexedDB offline sync</p>
+          <div class="links">
+            <a class="btn btn-outline btn-small" href="https://restaurant-ms-delta.vercel.app" target="_blank" rel="noopener">Live site &nearr;</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project project-full reveal">
+        <div>
+          <div class="badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 22h8M12 15v7M7 3h10l-1 7a4 4 0 0 1-8 0L7 3Z"/></svg>
+          </div>
+          <span class="tag">Product &middot; Oct 2026</span>
+          <h3>Bar &amp; Wine POS</h3>
+          <p>Point of sale and stock for liquor stores and bars. Products sell by case, bottle or ml with per-product unit conversion; every stock change goes through an append-only ledger. It handles bar tabs and recipes, purchases and supplier payments, cash shifts, age-confirmation and trading-hour checks, and an offline till that syncs idempotently. A platform panel manages plans and suspensions.</p>
+          <p>A concurrency test fires twelve simultaneous sales at five bottles and checks that exactly five succeed. It's deployed and still in testing.</p>
+          <p class="stack">Next.js, TypeScript, Supabase / Postgres (RLS), Dexie offline queue</p>
+          <div class="links">
+            <a class="btn btn-outline btn-small" href="https://bar-wine-pos.vercel.app" target="_blank" rel="noopener">Live site &nearr;</a>
+          </div>
+        </div>
+      </article>
+
       <article class="project reveal">
         <a class="shot" href="lanka-wear/" aria-label="Open the Lanka Wear case study">
           <img src="lanka-wear/images/d01-home.webp" width="1600" height="1000" loading="lazy" alt="Lanka Wear home page with a full-width fashion photo">
@@ -289,6 +335,13 @@
 
       <h3 class="more-h reveal">More projects</h3>
       <div class="reveal">
+        <div class="list-row"><h4>Tuition LMS</h4><p>A learning and administration system for Sri Lankan tuition teachers and institutes: QR student cards with scan attendance, NFC staff attendance, fees and bank-deposit billing, course videos on Cloudflare R2, quizzes and report cards, a parent portal, student number + PIN sign-in, and data export and deletion controls. Over 1,000 database tests pass. Built, not yet deployed. <span class="muted">Next.js, Supabase, pgTAP.</span></p></div>
+        <div class="list-row"><h4>JobLanka</h4><p>A Sri Lankan job portal for seekers, employers and agencies, with guest apply, interview scheduling, PayHere and bank-transfer payments, moderation and an audit log. 250 end-to-end checks pass. Built, not yet launched. <span class="muted">Next.js, Supabase.</span></p></div>
+        <div class="list-row"><h4>Desktop &amp; device tools</h4><p>TurboGet, a multi-connection download manager; Pagewise, an offline PDF editor; Router Manager, a local web app for my 4G router; and View Mini Manager, an Electron remote and cast tool for an Android TV box. TurboGet, Router Manager (Windows and Android) and Pagewise are sold with a 14-day trial and licence keys through <a href="https://www.shenzee.lk/software" target="_blank" rel="noopener">shenzee.lk</a>. <span class="muted">Electron, React, TypeScript.</span></p></div>
+        <div class="list-row"><h4>Lanka TV</h4><p>A native Android TV app that plays Sri Lankan IPTV channels first and world channels after, with stream-health dots, favourites and a phone page for adding your own playlists. Running on my TCL TV. <span class="muted">Java, Media3 ExoPlayer.</span></p></div>
+        <div class="list-row"><h4>SHENZEE Store for LankaHost</h4><p>A separate edition of my POS on MySQL for cPanel hosting, with its own Windows and Android offline apps and lifetime licence keys. <span class="muted">Next.js, MySQL, Electron, Capacitor.</span></p></div>
+        <div class="list-row"><h4>Pharmacy store, refill reminders &amp; Tap Rush</h4><p>An online pharmacy storefront with prescription upload and pharmacist review; a separate staff tool that emails pharmacy staff when a customer's medicine is due for a refill; and Tap Rush, a 30-second tapping game packaged for Google Play. <span class="muted">React, Supabase, Capacitor.</span></p></div>
+        <div class="list-row"><h4>Animated video series</h4><p>&ldquo;Echoes of History&rdquo;, ten vertical history clips, and sales videos for my products, all rendered from code with scripted voice and subtitles. <span class="muted">Playwright, ffmpeg, Python.</span></p></div>
         <div class="list-row"><h4>Internal tools &amp; automation</h4><p>Smaller web tools and Apps Script automations for data management, reporting and workflows, alongside Field Force Connect. <span class="muted">Internal Celogen system.</span></p></div>
         <div class="list-row"><h4>Smart food transport monitor</h4><p>My HND final-year project: ESP32 sensors feeding a Flask dashboard with a Random Forest model that predicts whether a shipment is still fit for transport, to cut food wastage (bananas as the case study). <span class="muted">Python, Flask, scikit-learn.</span></p></div>
       </div>
